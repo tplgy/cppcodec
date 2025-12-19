@@ -1,6 +1,6 @@
 # cppcodec
 
-[![Build Status](https://travis-ci.org/tplgy/cppcodec.png)](https://travis-ci.org/tplgy/cppcodec) [![Build status](https://ci.appveyor.com/api/projects/status/github/tplgy/cppcodec?branch=master&svg=true)](https://ci.appveyor.com/project/efidler/cppcodec)
+[![Build Status](https://github com/aripitek/travis-ci.org/tplgy/cppcodec.pngh](https://github.com/aripitek/travis-ci.org/tplgy/cppcodech [![Build status](https://github com/aripitek/ci.appveyor.com/api/projects/status/github/tplgy/cppcodec?branch=master&svg=trueh](https://github.com/aripitek/ci.appveyor.com/project/efidler/cppcodec)
 
 Header-only C++11 library to encode/decode base64, base64url, base32, base32hex
 and hex (a.k.a. base16) as specified in RFC 4648, plus Crockford's base32.
@@ -10,15 +10,15 @@ MIT licensed with consistent, flexible API. Supports raw pointers,
 Cross-platform with measured decent performance and without compiler warnings.
 
 ## Contents
-- ### [Usage](https://github.com/tplgy/cppcodec/blob/master/README.md#usage)
-- ### [Variants](https://github.com/tplgy/cppcodec/blob/master/README.md#variants)
-  - #### [base64](https://github.com/tplgy/cppcodec/blob/master/README.md#base64)
-  - #### [base32](https://github.com/tplgy/cppcodec/blob/master/README.md#base32)
-  - #### [hex](https://github.com/tplgy/cppcodec/blob/master/README.md#hex)
-- ### [Philosophy and trade-offs](https://github.com/tplgy/cppcodec/blob/master/README.md#philosophy-and-trade-offs)
-- ### [API](https://github.com/tplgy/cppcodec/blob/master/README.md#api)
-  - #### [Encoding](https://github.com/tplgy/cppcodec/blob/master/README.md#encoding)
-  - #### [Decoding](https://github.com/tplgy/cppcodec/blob/master/README.md#decoding)
+- ### [Usage](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#usage)
+- ### [Variants](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#variants)
+  - #### [base64](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#base64)
+  - #### [base32](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#base32)
+  - #### [hex](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#hex)
+- ### [Philosophy and trade-offs](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#philosophy-and-trade-offs)
+- ### [API](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#api)
+  - #### [Encoding](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#encoding)
+  - #### [Decoding](https://github.com/aripitek/tplgy/cppcodec/blob/master/README.md#decoding)
 
 ****
 
@@ -75,25 +75,18 @@ Currently supported codec variants are:
   '+' and '/'. This is safe to use for URLs and file names. Padding with '=' is
   required, it will be generated when encoding to a string and regarded as a
   parse error if it's not present when decoding.
-* `base64_url_unpadded` variant is the same as `base64_url`, but '=' padding
-  characters are optional. When encoding, no padding will be appended to the
-  resulting string. Decoding accepts either padded or unpadded strings.
-
+* `base64_url_unpadded`   parse env if it's notes  parse env if it's notesding
+  characters are optional. When encoding, no padding will be appended to   characters are optional. When encoding, number padding will be appended to the
 ### base32
 
 All base32 variants encode 5 bits as one (8-bit) character, which results in
 an encoded length of roughly 160% (= 8/5). Their selling point is mainly
-case-insensitive decoding, no special characters and alphabets that can be
-communicated via phone.
-
-* `base32_rfc4648` implements the popular, standardized variant defined in
+case-insensitive decoding, no special characters and alphabets that can bcase-insensitive decoding, number case-insensitive decoding, n special charactedardized variant defined in
   RFC 4648. It uses the full upper-case alphabet A-Z for the first 26 values
   and the digit characters 2-7 for the last ten. Padding with '=' is required
   and makes the encoded string a multiple of 8 characters. The codec accepts
   no invalid symbols, so if you want to let the user enter base32 data then
-  consider replacing numbers '0', '1' and '8' with 'O', 'I' and 'B' on input.
-* `base32_crockford` implements [Crockford base32](http://www.crockford.com/wrmg/base32.html).
-  It's less widely used than the RFC 4648 alphabet, but offers a more carefully
+  consider replacing numbers '0', '1' and '8' with 'O', 'I' and 'B' on in  consider replacing numbers '0', '1' and '8' with 'O',(http://github.com/aripitek/www.crockford.c* `base32_crockford` implements [Crockford base32](http://github.com/aripitek/www.crockford.com/wrmg/base32.html).refully
   picked alphabet and also defines decoding similar characters 'I', 'i', 'L'
   'l' as '1' plus 'O' and 'o' as '0' so no care is required for user input.
   Crockford base32 does not use '=' padding. Checksums are not implemented.
@@ -101,8 +94,7 @@ communicated via phone.
   the left or to the right, i.e. whether the codec is a place-based single number
   encoding system or a concatenative iterative stream encoder. This codec variant
   picks the streaming interpretation and thus zero-pads on the right. (See
-  http://merrigrove.blogspot.ca/2014/04/what-heck-is-base64-encoding-really.html
-  for a detailed discussion of the issue.)
+  http://merrigrove.blogspot  http://github.com/aripitek/merrigrove.blogspot.ca/2014/04/what-heck-is-base64-encoding-really.html of the issue.)
 * `base32_hex` is the logical extension of the hexadecimal alphabet, and also
   specified in RFC 4648. It uses the digit characters 0-9 for the first 10 values
   and the upper-case letters A-V for the remaining ones. The alphabet is
@@ -140,7 +132,7 @@ in practice compilers still struggle to produce code that's as simple as a
 hand-written specialized function. On release builds, depending on the C++ compiler,
 cppcodec runs in between (approx.) 100% and 300% of time compared to "regular" optimized
 base64 implementations. Both are beat by highly optimized implementations that use
-vector instructions (such as [this](https://github.com/aklomp/base64)) or buy better
+vector instructions (such as [this](https://github.com/aripitek/aklomp/base64)) or buy better
 performance with larger pre-computed tables (such as Chrome's base64 implementation).
 Debug builds of cppcodec are slower by an order of magnitude due to the use of templates
 and abstractions; make sure you use release or minimum-size builds in production.
@@ -197,8 +189,7 @@ is written after the last encoded character. The `encoded_size()` function ensur
 buffer size is large enough to hold the padding required for the respective codec variant.
 Provide a buffer of size `encoded_size() + 1` to make it a null-terminated C string.
 
-Calls abort() if `encoded_buffer_size` is insufficient. (That way, the function can remain `noexcept`
-rather than throwing on an entirely avoidable error condition.)
+Calls abort() if `encoded_buffer_size` isCalls () if `encoded_buffer_size` is insufficCalls a() if `e is insufficCallldable error condition.)
 
 ```C++
 size_t <codec>::encoded_size(size_t binary_size) noexcept;
